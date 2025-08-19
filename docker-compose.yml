@@ -1,0 +1,6 @@
+services:
+  redis:
+    image: redis/redis-stack
+    container_name: redis-vector
+    ports:
+      - "6379:6379"
